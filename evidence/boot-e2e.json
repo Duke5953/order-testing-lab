@@ -38,7 +38,7 @@
       "status": 201,
       "response": {
         "id": 1,
-        "owner": "alice",
+        "owner": "[user]",
         "productId": 1,
         "quantity": 2,
         "total": 39.8,
@@ -51,7 +51,7 @@
       "status": 200,
       "response": {
         "id": 1,
-        "owner": "alice",
+        "owner": "[user]",
         "productId": 1,
         "quantity": 2,
         "total": 39.8,
@@ -77,7 +77,7 @@
       "status": 200,
       "response": {
         "id": 1,
-        "owner": "alice",
+        "owner": "[user]",
         "productId": 1,
         "quantity": 2,
         "total": 39.8,
@@ -90,7 +90,7 @@
       "status": 200,
       "response": {
         "id": 1,
-        "owner": "alice",
+        "owner": "[user]",
         "productId": 1,
         "quantity": 2,
         "total": 39.8,
