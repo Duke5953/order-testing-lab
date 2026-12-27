@@ -9,7 +9,7 @@
     "reload restores authenticated session",
     "cancel restores stock and disables repeat cancellation",
     "insufficient stock has actionable error",
-    "bob cannot see alice orders",
+    "bob cannot see another user's orders",
     "mobile has no horizontal overflow",
     "no javascript errors"
   ],
