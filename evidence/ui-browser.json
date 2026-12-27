@@ -1,0 +1,18 @@
+{
+  "browser": "Installed Edge via existing playwright-core; Python unavailable",
+  "url": "http://127.0.0.1:8081/",
+  "checks": [
+    "public product and disabled anonymous purchase",
+    "wrong password actionable error and cleared password",
+    "quantity changes visible amount",
+    "purchase creates own order and deducts stock",
+    "reload restores authenticated session",
+    "cancel restores stock and disables repeat cancellation",
+    "insufficient stock has actionable error",
+    "bob cannot see alice orders",
+    "mobile has no horizontal overflow",
+    "no javascript errors"
+  ],
+  "errors": [],
+  "passed": 10
+}

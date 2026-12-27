@@ -1,0 +1,144 @@
+{
+  "started": "2026-12-21T06:15:30.130Z",
+  "ended": "2026-12-21T06:15:30.475Z",
+  "outcome": "PASS",
+  "steps": [
+    {
+      "method": "GET",
+      "path": "/api/csrf",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/login",
+      "status": 204,
+      "response": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/csrf",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/products",
+      "status": 200,
+      "response": [
+        {
+          "id": 1,
+          "name": "Notebook",
+          "price": 19.9,
+          "stock": 10
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/orders",
+      "status": 201,
+      "response": {
+        "id": 1,
+        "owner": "alice",
+        "productId": 1,
+        "quantity": 2,
+        "total": 39.8,
+        "status": "CREATED"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/1",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "owner": "alice",
+        "productId": 1,
+        "quantity": 2,
+        "total": 39.8,
+        "status": "CREATED"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/products",
+      "status": 200,
+      "response": [
+        {
+          "id": 1,
+          "name": "Notebook",
+          "price": 19.9,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/orders/1/cancel",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "owner": "alice",
+        "productId": 1,
+        "quantity": 2,
+        "total": 39.8,
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/orders/1/cancel",
+      "status": 200,
+      "response": {
+        "id": 1,
+        "owner": "alice",
+        "productId": 1,
+        "quantity": 2,
+        "total": 39.8,
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/products",
+      "status": 200,
+      "response": [
+        {
+          "id": 1,
+          "name": "Notebook",
+          "price": 19.9,
+          "stock": 10
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/orders",
+      "status": 409,
+      "response": {
+        "status": 409,
+        "message": "Insufficient stock"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/orders",
+      "status": 400,
+      "response": {
+        "status": 400,
+        "message": "Invalid request body"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/logout",
+      "status": 204,
+      "response": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/1",
+      "status": 401,
+      "response": ""
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "provenance": "Derived from existing local execution XML dated 2026-12-21; exported 2026-12-27, not a new test execution. Environment properties, stdout and stderr omitted. Source file timestamps precede these reports; source manifest records exported bytes, not proof of historical identity.",
+  "suites": [
+    {
+      "suite": "lab.OrderServiceTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": null,
+      "source_report": "target/offline-tests/surefire-reports/TEST-lab.OrderServiceTest.xml",
+      "source_sha256": "13ab6a69eb2cff864d751a7f39ae0e97d650dcf846a6525cf77812138c832084",
+      "cases": [
+        {
+          "name": "quantityBoundary(int)[1]",
+          "class": "lab.OrderServiceTest",
+          "seconds": "0.326",
+          "outcome": "passed"
+        },
+        {
+          "name": "quantityBoundary(int)[2]",
+          "class": "lab.OrderServiceTest",
+          "seconds": "0.009",
+          "outcome": "passed"
+        },
+        {
+          "name": "quantityBoundary(int)[3]",
+          "class": "lab.OrderServiceTest",
+          "seconds": "0.01",
+          "outcome": "passed"
+        },
+        {
+          "name": "maximumQuantityAcceptedWhenStockAvailable",
+          "class": "lab.OrderServiceTest",
+          "seconds": "0.035",
+          "outcome": "passed"
+        },
+        {
+          "name": "otherOwnerCannotReadOrCancel",
+          "class": "lab.OrderServiceTest",
+          "seconds": "0.016",
+          "outcome": "passed"
+        },
+        {
+          "name": "missingOrder",
+          "class": "lab.OrderServiceTest",
+          "seconds": "0.012",
+          "outcome": "passed"
+        },
+        {
+          "name": "cancelTwiceRestoresOnce",
+          "class": "lab.OrderServiceTest",
+          "seconds": "0.017",
+          "outcome": "passed"
+        },
+        {
+          "name": "insufficientStockRollsBack",
+          "class": "lab.OrderServiceTest",
+          "seconds": "0.014",
+          "outcome": "passed"
+        },
+        {
+          "name": "missingProductDoesNotCreateOrder",
+          "class": "lab.OrderServiceTest",
+          "seconds": "0.007",
+          "outcome": "passed"
+        },
+        {
+          "name": "invalidStateCannotRestoreStock",
+          "class": "lab.OrderServiceTest",
+          "seconds": "0.012",
+          "outcome": "passed"
+        },
+        {
+          "name": "simultaneousOrdersCannotOversell",
+          "class": "lab.OrderServiceTest",
+          "seconds": "0.019",
+          "outcome": "passed"
+        },
+        {
+          "name": "exactMoneyAndStock",
+          "class": "lab.OrderServiceTest",
+          "seconds": "0.014",
+          "outcome": "passed"
+        },
+        {
+          "name": "simultaneousCancellationRestoresOnce",
+          "class": "lab.OrderServiceTest",
+          "seconds": "0.02",
+          "outcome": "passed"
+        },
+        {
+          "name": "exactStockBoundary",
+          "class": "lab.OrderServiceTest",
+          "seconds": "0.01",
+          "outcome": "passed"
+        }
+      ]
+    },
+    {
+      "suite": "lab.OrderApiIT",
+      "tests": 21,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "timestamp": null,
+      "source_report": "target/offline-tests/failsafe-reports/TEST-lab.OrderApiIT.xml",
+      "source_sha256": "83780973f94d0c3f803dea38465d5f6eab52b0c66cacd7feff0473b7987faccf",
+      "cases": [
+        {
+          "name": "insufficientStockIsAtomic",
+          "class": "lab.OrderApiIT",
+          "seconds": "1.906",
+          "outcome": "passed"
+        },
+        {
+          "name": "anotherUserCannotAccessOrCancel",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.248",
+          "outcome": "passed"
+        },
+        {
+          "name": "nonexistentResources",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.125",
+          "outcome": "passed"
+        },
+        {
+          "name": "publicProducts",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.065",
+          "outcome": "passed"
+        },
+        {
+          "name": "anonymousCannotReadOrders",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.025",
+          "outcome": "passed"
+        },
+        {
+          "name": "completeLifecycle",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.231",
+          "outcome": "passed"
+        },
+        {
+          "name": "csrfStillRequiredForLoginAndLogout",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.153",
+          "outcome": "passed"
+        },
+        {
+          "name": "missingFieldsAndMalformedJson",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.126",
+          "outcome": "passed"
+        },
+        {
+          "name": "logoutInvalidatesSession",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.093",
+          "outcome": "passed"
+        },
+        {
+          "name": "anonymousCannotListOrders",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.011",
+          "outcome": "passed"
+        },
+        {
+          "name": "ownOrderListIsFilteredAndNewestFirst",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.304",
+          "outcome": "passed"
+        },
+        {
+          "name": "homepageAndAssetsArePublic",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.042",
+          "outcome": "passed"
+        },
+        {
+          "name": "anonymousWithCsrfCannotCreate",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.028",
+          "outcome": "passed"
+        },
+        {
+          "name": "loginRejectsWrongPassword",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.087",
+          "outcome": "passed"
+        },
+        {
+          "name": "invalidQuantity(String)[1]",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.118",
+          "outcome": "passed"
+        },
+        {
+          "name": "invalidQuantity(String)[2]",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.102",
+          "outcome": "passed"
+        },
+        {
+          "name": "invalidQuantity(String)[3]",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.096",
+          "outcome": "passed"
+        },
+        {
+          "name": "invalidQuantity(String)[4]",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.094",
+          "outcome": "passed"
+        },
+        {
+          "name": "invalidQuantity(String)[5]",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.108",
+          "outcome": "passed"
+        },
+        {
+          "name": "invalidQuantity(String)[6]",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.085",
+          "outcome": "passed"
+        },
+        {
+          "name": "csrfRequiredEvenAfterLogin",
+          "class": "lab.OrderApiIT",
+          "seconds": "0.086",
+          "outcome": "passed"
+        }
+      ]
+    }
+  ],
+  "source_manifest_sha256": {
+    "src/main/resources/application.properties": "f593bdc451a2c3cf17b707ddedb97f8214dc0a24f666de38cfcc5d9af026730b",
+    "src/main/java/lab/Api.java": "590b3417a66470ec58e094669c53865e65e2149c475f62a180a28aaf3adcb487",
+    "src/main/java/lab/Application.java": "29194c25dab0ee8095279ea62eb9fabbe9f49c5d4af1a39af18737112faf80a6",
+    "src/main/java/lab/Model.java": "e544b4c1c2ae2d065954c4c95c0ae3e9676384544e71397e907482725cc7a501",
+    "src/main/java/lab/OrderService.java": "4a7a0aa258465947f10af6f2a0bbdd30453e056446b03df19b52631538077e36",
+    "src/main/java/lab/SecurityConfig.java": "6b6f6e703ae3f92803b9511f14031d3b1731a7a2669eb5ccd661c3dce868ed54",
+    "src/main/resources/static/index.html": "579b89c535ee2c947c3ec8c46f05b3eef6fe07a18c9d52676e86be71743952ba",
+    "src/main/resources/static/shop.css": "ff2cb1d88b941fd47515832e5e4e2a2be8b85ce58cdbbb3ea0251d51186c3a2c",
+    "src/main/resources/static/shop.js": "61a915371448e15ee74e6555e7211fa4bcf9f33bfaa87a1fb227ea73ef0c64f7",
+    "src/test/java/lab/OrderApiIT.java": "4957c125cfbe88e144fa6f40dd78f5b377cc3839b7a9ec80c0b2b6845e1ef351",
+    "src/test/java/lab/OrderServiceTest.java": "452b4550763008f90b60fc18896b28a7971ece47a55a371d449a5f3b000c1bf7"
+  }
+}

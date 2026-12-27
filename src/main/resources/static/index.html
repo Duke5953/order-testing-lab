@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>小店 · 购物练习</title><link rel="stylesheet" href="/shop.css"><script src="/shop.js" defer></script></head>
+<body>
+<header><div class="wrap header"><a class="brand" href="/">小店<span>购物练习</span></a><nav aria-label="页面导航"><a href="#products">选购商品</a><a href="#orders">我的订单</a></nav></div></header>
+<main class="wrap">
+<div class="intro"><h1>选一件，试着下单。</h1><p>这是本机演示商店，不涉及付款。下单会扣减库存，取消会恢复库存。</p></div>
+<div class="layout">
+<section id="products" aria-labelledby="products-title"><div class="section-heading"><h2 id="products-title">商品</h2><button id="refresh-products" class="quiet" type="button">刷新库存</button></div><p id="product-message" role="status">正在读取商品…</p><div id="product-list"></div></section>
+<aside aria-labelledby="account-title"><h2 id="account-title">登录账号</h2><p id="account-state">登录后可下单和查看自己的订单。</p><form id="login-form"><label for="username">账号</label><input id="username" name="username" autocomplete="username" required maxlength="100"><label for="password">密码</label><input id="password" name="password" type="password" autocomplete="current-password" required maxlength="200"><button type="submit">登录</button></form><button id="logout" class="quiet" type="button" hidden>退出登录</button><details><summary>演示账号</summary><p>alice / alice-demo<br>bob / bob-demo</p><p>密码公开，仅供本机练习。切换账号可以检查订单是否互相隔离。</p></details><p id="account-message" role="status"></p></aside>
+</div>
+<section id="orders" class="orders" aria-labelledby="orders-title"><div class="section-heading"><div><h2 id="orders-title">我的订单</h2><p>只显示当前登录账号的订单。</p></div><button id="refresh-orders" class="quiet" type="button">刷新订单</button></div><p id="order-message" role="status">请先登录，再查看订单。</p><div id="order-list"></div></section>
+<footer>本地购物练习 · 服务重启后，演示商品和订单将重置。</footer>
+</main></body></html>
